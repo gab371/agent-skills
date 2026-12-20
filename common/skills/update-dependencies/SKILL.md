@@ -1,6 +1,6 @@
 ---
 name: update-dependencies
-description: Update Maven dependencies and plugins of a Java service, keep the build green (tests and any build gate: Enforcer, ArchUnit, JaCoCo...) and open a PR/MR. Run it with /update-dependencies.
+description: "Update Maven dependencies and plugins of a Java service, keep the build green (tests and any build gate: Enforcer, ArchUnit, JaCoCo...) and open a PR/MR. Run it with /update-dependencies."
 disable-model-invocation: true
 metadata:
   author: Gabriel Bénétoux
