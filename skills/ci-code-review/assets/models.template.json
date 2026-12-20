@@ -1,0 +1,53 @@
+{
+  "$comment": "Model tiers for the multi-agent skills (code-review, ci-code-review). This file belongs to the project: edit it freely and commit it. It was created from the skill's template by init_models.py and is never overwritten by `npx skills update`. Tiers: high, medium, low, fast; `default` and `TBD` mean the current model.",
+  "runtimes": {
+    "cursor": {
+      "label": "Cursor",
+      "models": {
+        "high": "TBD",
+        "medium": "TBD",
+        "low": "TBD",
+        "fast": "TBD"
+      }
+    },
+    "claude": {
+      "label": "Claude Code",
+      "models": {
+        "high": "opus",
+        "medium": "sonnet",
+        "low": "haiku",
+        "fast": "sonnet"
+      }
+    },
+    "cline": {
+      "label": "Cline (AWS Bedrock)",
+      "models": {
+        "high": "anthropic.claude-opus-4-6-v1",
+        "medium": "anthropic.claude-sonnet-4-6-v1",
+        "low": "anthropic.claude-haiku-4-5-20251001-v1:0",
+        "fast": "anthropic.claude-haiku-4-5-20251001-v1:0"
+      },
+      "note": "Launch each group with `new_task`, using a mode configured with the resolved model."
+    },
+    "copilot": {
+      "label": "GitHub Copilot",
+      "models": {
+        "high": "TBD",
+        "medium": "TBD",
+        "low": "TBD",
+        "fast": "TBD"
+      },
+      "note": "Copilot Chat cannot launch parallel sub-agents: run the triggered groups one after another in this conversation, writing each group's file before starting the next."
+    },
+    "kilo": {
+      "label": "Kilo Code",
+      "models": {
+        "high": "TBD",
+        "medium": "TBD",
+        "low": "TBD",
+        "fast": "TBD"
+      },
+      "note": "Set provider/model IDs (e.g. amazon-bedrock/...)."
+    }
+  }
+}

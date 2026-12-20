@@ -1,0 +1,14 @@
+{
+  "$comment": "Which routing table reviews which language. Default shipped with the skill; a repository overrides it with .agents/skill-routing.json (see SKILL.md, Step 2). Entries are tried in order; the first whose 'extensions' and 'detect' match the changed production files wins.",
+  "languages": {
+    "react": {
+      "extensions": [".tsx", ".jsx", ".ts"],
+      "detect": { "dependency": "react" },
+      "skills": [
+        "vercel-react-best-practices",
+        "vercel-composition-patterns",
+        "web-design-guidelines"
+      ]
+    }
+  }
+}

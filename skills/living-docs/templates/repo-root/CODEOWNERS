@@ -1,0 +1,20 @@
+# template
+# path: .github/CODEOWNERS on GitHub; on GitLab one of CODEOWNERS, docs/CODEOWNERS, .gitlab/CODEOWNERS
+#   (GitLab reads the first it finds in that order: keep one file only). GitLab sections ([Section])
+#   and required approvals may be used when the team uses them.
+# tier: core
+# readers: the code host (automatic review requests), reviewers
+# sources: docs/overview/ownership.md "Owners per area"; team handles only
+# done when:
+#   - Every area of docs/overview/ownership.md has a line, and nothing else does
+#   - Owners are teams or groups, not single people, unless the owner page says so
+#   - Remove these template lines when writing the file
+#   - When no owner was given, write the file with commented lines and a TO CONFIRM comment;
+#     audit A08 keeps reporting it until owners are filled in
+#
+# One line per area, most general first: later lines win.
+# Every owner below must appear in docs/overview/ownership.md.
+
+*                     @<org>/<team>
+/docs/                @<org>/<team>
+/<area-path>/         @<org>/<area-team>
