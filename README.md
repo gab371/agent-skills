@@ -30,6 +30,17 @@ Personal agent skills (Claude Code, Cursor, and others reading `SKILL.md`), plus
 | `p2play-release` | Core / game / hub release and pin flow |
 | `p2play-core-dev` | Working inside `p2play-core` |
 
+## Three.js & 3D Game Pipeline (`threejs/skills`)
+
+| Skill | What it does |
+|---|---|
+| `slop-to-spec` | Translates casual/vague game prompts into concrete Three.js / physics / P2Play specs and teaches key terms |
+| `asset-pipeline-cc0-blender` | Sources zero-account CC0 assets, cleans/separates kart parts in Blender, optimizes `.glb` |
+| `colab-3d-batch` | Optional Google Colab batch 3D asset generation (TRELLIS / Hunyuan3D / TripoSR) via `colab-mcp` |
+| `threejs-storybook-pbr` | Bright, glare-free Switch 2 Storybook PBR lighting, SSS shaders, selective bloom, grass/flower carpets, GLSL energy pads |
+| `threejs-blender-cc0-pipeline` | Automated Poly Haven CC0 fetcher, Blender Cycles botanical card baker/tree builder, safe `gltf-transform` wrapper |
+| `threejs-visual-qa` | GLB primitive/shadow draw-call auditor, read-only renderer telemetry, Playwright visual QA checklist |
+
 Tickets are a Git issue (`123`) or a Jira key (`ABC-123`), always optional.
 
 ## Install
@@ -43,6 +54,6 @@ npx skills add gab371/agent-skills --skill create-plan implem-plan
 npx skills install                                      # restore from skills-lock.json
 ```
 
-Skills are discovered by their `SKILL.md` anywhere under `common/skills/` and `p2play/skills/`. Each folder is self-contained.
+Skills are discovered by their `SKILL.md` anywhere under `common/skills/`, `p2play/skills/`, and `threejs/skills/`. Each folder is self-contained.
 
 Manual: copy or symlink a skill folder into `~/.claude/skills/` (or `.claude/skills/` of a project).
