@@ -1,0 +1,243 @@
+{
+  "skills": {
+    "asset-optimization": {
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "computedHash": "b245a25d916e541dcdfeab9ff909aeab3a1caf2a9e5d405370464395c8a9e41b",
+      "skillPath": ".claude/skills/asset-optimization/SKILL.md",
+      "source": "arjun988/blender-skills",
+      "sourceType": "github"
+    },
+    "biome-worlds": {
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "computedHash": "179287817374a873023714b4fdddc1f4e49503843adf27cb093cd27bedb678a3",
+      "skillPath": ".claude/skills/biome-worlds/SKILL.md",
+      "source": "arjun988/blender-skills",
+      "sourceType": "github"
+    },
+    "blender-image-to-3d": {
+      "commit": "f5a1a73aad4a75911185df76dcafd60b1a506c6d",
+      "computedHash": "94d6669dc51759e540a5d7a0a2924a0a9b2f5dd893d0876bd9c38389f32f9a22",
+      "skillPath": "skills/blender-image-to-3d/SKILL.md",
+      "source": "majidmanzarpour/blender-game-skills",
+      "sourceType": "github"
+    },
+    "create-game-assets": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "5cd1533c1c73bc90f133de95316046542e20ff29291cacb6e6641d00ad9cd933",
+      "skillPath": "skills/disciplines/create-game-assets/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "environment-artist": {
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "computedHash": "98fe3c3e72ba29f5f7169f738331f1cddc746f863bd0e715fcfdd2bab2d5853b",
+      "skillPath": ".claude/skills/environment-artist/SKILL.md",
+      "source": "arjun988/blender-skills",
+      "sourceType": "github"
+    },
+    "game-feel": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "46e1d4adef01ae2b63aa69ca6faa41d1830da3088a04f6655eeb1bc29e6c7cb2",
+      "skillPath": "skills/disciplines/game-feel/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "game-visuals": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "b20e36f0b1843471873bd8f64bb85989d5ba5c55001750a9fd138454216d822b",
+      "skillPath": "skills/disciplines/game-visuals/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "genre-racing-sports": {
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "computedHash": "f8268f51f8e45d326f35e2aa30b097515dd6c40a8621bb3e847d8cb5d8ce3bfe",
+      "skillPath": ".claude/skills/genre-racing-sports/SKILL.md",
+      "source": "arjun988/blender-skills",
+      "sourceType": "github"
+    },
+    "level-design": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "1b1b4eb134384bf6a4b11e5084e4376d17b4dc07d3315e285e3a4fdb219a0f66",
+      "skillPath": "skills/disciplines/level-design/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "qa-review": {
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "computedHash": "5b1189a553667f006318b2aafbee55c181748b247fe9ff6fda9aa84f2fcd9b05",
+      "skillPath": ".claude/skills/qa-review/SKILL.md",
+      "source": "arjun988/blender-skills",
+      "sourceType": "github"
+    },
+    "retopology": {
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "computedHash": "6783badc3e140fdef23cbe1a753b54d8bca2b20aba296f8de05528d72279c743",
+      "skillPath": ".claude/skills/retopology/SKILL.md",
+      "source": "arjun988/blender-skills",
+      "sourceType": "github"
+    },
+    "shader-programming": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "dc7f24232d932a3abf1505617fda1bd433574932a786a9dff5802216218b4b12",
+      "skillPath": "skills/disciplines/shader-programming/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "stylized-style": {
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "computedHash": "50652c0a2ebe67d89652f72e5e4e6080d78b1d08ce255936350c78fd8b0582eb",
+      "skillPath": ".claude/skills/stylized-style/SKILL.md",
+      "source": "arjun988/blender-skills",
+      "sourceType": "github"
+    },
+    "texture-workflow": {
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "computedHash": "fd84bd343b7fb6a3d738414ebe492dd790820c3cfad381212fd435f4454f2500",
+      "skillPath": ".claude/skills/texture-workflow/SKILL.md",
+      "source": "arjun988/blender-skills",
+      "sourceType": "github"
+    },
+    "threejs-aaa-graphics-builder": {
+      "commit": "def2d5b2525bde4cfc1a4f4be33049f7a09c60c9",
+      "computedHash": "471efa220149fa2719a3507bfcad23c34e701cda81b68976385b818dd8cf42ad",
+      "skillPath": "skills/threejs-aaa-graphics-builder/SKILL.md",
+      "source": "majidmanzarpour/threejs-game-skills",
+      "sourceType": "github"
+    },
+    "threejs-aaa-vfx-builder": {
+      "commit": "def2d5b2525bde4cfc1a4f4be33049f7a09c60c9",
+      "computedHash": "89afcf01af98a7803155cede4fe3117aa9549f37b820e5f304f7436910fb6bd7",
+      "skillPath": "skills/threejs-aaa-vfx-builder/SKILL.md",
+      "source": "majidmanzarpour/threejs-game-skills",
+      "sourceType": "github"
+    },
+    "threejs-asset-pipeline": {
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "computedHash": "9e8ab1be658a02ed528fed445eebedaeb15ac905c19c68f1855d798b607ec57f",
+      "skillPath": "skills/threejs-asset-pipeline/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-audio": {
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "computedHash": "248d828cdda757afbe5b0473dbee70fa54eff229b74397a44fd9f0e6dfb1b935",
+      "skillPath": "skills/threejs-audio/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-bloom": {
+      "commit": "9384ecd3073733427b21748eb07d10b288142392",
+      "computedHash": "1b9381f35d0c3c89dd1c2d7d0ef3fb80756f9be22643a23cb2898db68e57e02b",
+      "skillPath": "skills/threejs-bloom/SKILL.md",
+      "source": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+      "sourceType": "github"
+    },
+    "threejs-camera-direction": {
+      "commit": "9384ecd3073733427b21748eb07d10b288142392",
+      "computedHash": "cc85eef7afd4a363dd90849b6642d24047153daf20c3feac94981eb4538c99a7",
+      "skillPath": "skills/threejs-camera-direction/SKILL.md",
+      "source": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+      "sourceType": "github"
+    },
+    "threejs-debug-profiler": {
+      "commit": "def2d5b2525bde4cfc1a4f4be33049f7a09c60c9",
+      "computedHash": "d863b17a70b0fe25a314b123439c854d4c6a0e8fdb2bfeb9a8e85dd4175f255a",
+      "skillPath": "skills/threejs-debug-profiler/SKILL.md",
+      "source": "majidmanzarpour/threejs-game-skills",
+      "sourceType": "github"
+    },
+    "threejs-exposure-color-grading": {
+      "commit": "9384ecd3073733427b21748eb07d10b288142392",
+      "computedHash": "c0eb15a4b280c28cb59ffadff14681278274f3aace82df4d2e68fe404cec11b8",
+      "skillPath": "skills/threejs-exposure-color-grading/SKILL.md",
+      "source": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+      "sourceType": "github"
+    },
+    "threejs-fundamentals": {
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "computedHash": "b84e9a843942805948af3d5895236764a5fe3905623fc58dcb739b9584f627dd",
+      "skillPath": "skills/threejs-fundamentals/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-game-director": {
+      "commit": "def2d5b2525bde4cfc1a4f4be33049f7a09c60c9",
+      "computedHash": "b34f0bd431c13a13744bf4bfa743064ad782608cc56a587e694b493a4040dc2b",
+      "skillPath": "skills/threejs-game-director/SKILL.md",
+      "source": "majidmanzarpour/threejs-game-skills",
+      "sourceType": "github"
+    },
+    "threejs-game-ui-designer": {
+      "commit": "def2d5b2525bde4cfc1a4f4be33049f7a09c60c9",
+      "computedHash": "23a738e4a17426f9010de7922b926403e3de3c85dbecd21068d6637e5c08548a",
+      "skillPath": "skills/threejs-game-ui-designer/SKILL.md",
+      "source": "majidmanzarpour/threejs-game-skills",
+      "sourceType": "github"
+    },
+    "threejs-gameplay-systems": {
+      "commit": "def2d5b2525bde4cfc1a4f4be33049f7a09c60c9",
+      "computedHash": "91af949e5146ae4d36f83cfe3ace62f189821c8efd4fbec083eae4df297fb203",
+      "skillPath": "skills/threejs-gameplay-systems/SKILL.md",
+      "source": "majidmanzarpour/threejs-game-skills",
+      "sourceType": "github"
+    },
+    "threejs-lighting": {
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "computedHash": "52d89bfdeb3e221d61b435650387c782efc053fb74685b268a3b15b2f35fbb7e",
+      "skillPath": "skills/threejs-lighting/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-loaders": {
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "computedHash": "ba5d9b99014ac5e95e1e9ae1f3ceec43634c67c32b9ea127f535b6c6f4aab56f",
+      "skillPath": "skills/threejs-loaders/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-materials": {
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "computedHash": "0e0b44c0daf0ea7f353d5774bd8b0f6bb765fb5db1bcd027d8c365845925a70e",
+      "skillPath": "skills/threejs-materials/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-performance": {
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "computedHash": "801d83f1a11d831bdb5fe5085a0a53f4fb6682b0f3e3f811bf0f774ce4a9ca1c",
+      "skillPath": "skills/threejs-performance/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-qa-release": {
+      "commit": "def2d5b2525bde4cfc1a4f4be33049f7a09c60c9",
+      "computedHash": "1bb58c2292f2ae4e5a3f0551296fd08f1c032aa6c5089a8a5167c7b51ceb414c",
+      "skillPath": "skills/threejs-qa-release/SKILL.md",
+      "source": "majidmanzarpour/threejs-game-skills",
+      "sourceType": "github"
+    },
+    "threejs-shaders": {
+      "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "computedHash": "8d658b87650699a6620d49696ba5a79bcdd9265f1a9495669e91a12534c51397",
+      "skillPath": "skills/threejs-shaders/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "uv-workflow": {
+      "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+      "computedHash": "a0500863c3facece670c80883cff314332ae187e0ca040eae0e918fd457e91ca",
+      "skillPath": ".claude/skills/uv-workflow/SKILL.md",
+      "source": "arjun988/blender-skills",
+      "sourceType": "github"
+    },
+    "web-game-playtest": {
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "5538c61501a1f7c37665d9290601d1ba98bdb4c40efe7b4392e586624a9f0e60",
+      "skillPath": "skills/web-engines/web-game-playtest/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

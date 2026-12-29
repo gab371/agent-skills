@@ -41,6 +41,21 @@ Personal agent skills (Claude Code, Cursor, and others reading `SKILL.md`), plus
 | `threejs-blender-cc0-pipeline` | Automated Poly Haven CC0 fetcher, Blender Cycles botanical card baker/tree builder, safe `gltf-transform` wrapper |
 | `threejs-visual-qa` | GLB primitive/shadow draw-call auditor, read-only renderer telemetry, Playwright visual QA checklist |
 
+## PeerKart / game dev (own skills)
+
+| Skill | Where | What it does |
+|---|---|---|
+| `arcade-racer-game-designer` | `gamedev/skills` | Kart racer game design (cups, shortcuts, items, AI) |
+| `create-map` | `gamedev/skills` | Full PeerKart welded-KCL circuit from one prompt |
+| `project-guidelines` | `gamedev/skills` | PeerKart architecture, art direction, QA runbook |
+| `p2play-stylized-blender` | `gamedev/skills` | Procedural stylized Blender assets (from p2play-open-assets) |
+
+`colab-3d-batch` and `asset-pipeline-cc0-blender` are in `threejs/skills`.
+
+## Third-party skills
+
+Not copied here. They are pinned in [`skills-lock.json`](./skills-lock.json) (Blender, gamedev and `threejs-*` skills) and restored with `npx skills install`. The Flutter/Dart skills come from the Antigravity Flutter plugin.
+
 Tickets are a Git issue (`123`) or a Jira key (`ABC-123`), always optional.
 
 ## Install
@@ -54,6 +69,6 @@ npx skills add gab371/agent-skills --skill create-plan implem-plan
 npx skills install                                      # restore from skills-lock.json
 ```
 
-Skills are discovered by their `SKILL.md` anywhere under `common/skills/`, `p2play/skills/`, and `threejs/skills/`. Each folder is self-contained.
+Skills are discovered by their `SKILL.md` anywhere under `common/skills/`, `p2play/skills/`, `threejs/skills/`, and `gamedev/skills/`. Each folder is self-contained.
 
 Manual: copy or symlink a skill folder into `~/.claude/skills/` (or `.claude/skills/` of a project).
