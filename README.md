@@ -49,6 +49,7 @@ Personal agent skills (Claude Code, Cursor, and others reading `SKILL.md`), plus
 | `create-map` | `gamedev/skills` | Full PeerKart welded-KCL circuit from one prompt |
 | `project-guidelines` | `gamedev/skills` | PeerKart architecture, art direction, QA runbook |
 | `p2play-stylized-blender` | `gamedev/skills` | Procedural stylized Blender assets (from p2play-open-assets) |
+| `blender-comfyui-assets` | `gamedev/skills` | Generic DA-agnostic Blender blockout → ComfyUI `Qwen-Image-2.1 Viggle Turbo v0.3` pipeline, surgical RGBA cutouts, shared bbox, visual QA |
 
 `colab-3d-batch` and `asset-pipeline-cc0-blender` are in `threejs/skills`.
 
