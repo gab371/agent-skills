@@ -4,7 +4,7 @@ Personal agent skills (Claude Code, Cursor, and others reading `SKILL.md`), plus
 
 | Skill | What it does |
 |---|---|
-| `slop-to-spec` | Language-agnostic prompt-to-spec translator with vocabulary teaching, shorthand macros (`juice`, `lookdev`, `perf`, `qa`, `slice`), and confirmation gate |
+| `slop-to-spec` | Silently upgrades casual prompts into internal specs, loads `skill-routing.json`, implements directly, and replies concisely without jargon |
 | `create-plan` / `implem-plan` | Categorized plans in `.plans/`, then step-by-step implementation |
 | `pr-fix-plan` | Triage a PR's review comments into a fix plan |
 | `code-review` / `ci-code-review` / `publish-review` | Multi-agent review, CI variant, publish on the PR |

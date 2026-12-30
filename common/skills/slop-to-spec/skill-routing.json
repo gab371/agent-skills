@@ -1,0 +1,4 @@
+{
+  "$comment": "Which routing table reviews/guides which language. Empty by default: a repository declares its own entries in .agents/skill-routing.json.",
+  "languages": {}
+}
