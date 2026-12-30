@@ -4,6 +4,7 @@ Personal agent skills (Claude Code, Cursor, and others reading `SKILL.md`), plus
 
 | Skill | What it does |
 |---|---|
+| `slop-to-spec` | Language-agnostic prompt-to-spec translator with vocabulary teaching, shorthand macros (`juice`, `lookdev`, `perf`, `qa`, `slice`), and confirmation gate |
 | `create-plan` / `implem-plan` | Categorized plans in `.plans/`, then step-by-step implementation |
 | `pr-fix-plan` | Triage a PR's review comments into a fix plan |
 | `code-review` / `ci-code-review` / `publish-review` | Multi-agent review, CI variant, publish on the PR |
@@ -34,7 +35,6 @@ Personal agent skills (Claude Code, Cursor, and others reading `SKILL.md`), plus
 
 | Skill | What it does |
 |---|---|
-| `slop-to-spec` | Translates casual/vague game prompts into concrete Three.js / physics / P2Play specs and teaches key terms |
 | `asset-pipeline-cc0-blender` | Sources zero-account CC0 assets, cleans/separates kart parts in Blender, optimizes `.glb` |
 | `colab-3d-batch` | Optional Google Colab batch 3D asset generation (TRELLIS / Hunyuan3D / TripoSR) via `colab-mcp` |
 | `threejs-storybook-pbr` | Bright, glare-free Switch 2 Storybook PBR lighting, SSS shaders, selective bloom, grass/flower carpets, GLSL energy pads |
