@@ -14,11 +14,9 @@ description: >-
 
 Translates a rough idea into a verifiable technical specification *before* editing code, so every iteration targets clean engineering quality and respects the active project's stack, architecture, and constraints.
 
-## Reference Vocabulary Maps
+## Reference Vocabulary Map
 
-Read only the reference pack that matches the prompt:
-- General software (UI/UX, architecture, performance, data, API/networking, testing, security): [vocab-map.md](./references/vocab-map.md)
-- Optional domain pack for 3D / WebGL / Three.js / real-time games / P2P physics: [vocab-gamedev-3d.md](./references/vocab-gamedev-3d.md)
+Read [vocab-map.md](./references/vocab-map.md) whenever translating casual phrases into concrete engineering terms.
 
 ## Fast-Path Bypass (Do Not Create Friction)
 
@@ -42,7 +40,7 @@ When triggered on a casual, vague, or multi-part prompt:
 1. **STOP — Do not write or edit code yet.**
 2. **Decode the Intent (1–2 sentences):** Restate what the user should *experience*, *see*, or *achieve*, plus the concrete scope (vertical slice vs refactor vs polish pass). If the user shared a screenshot, sketch, error log, or example, extract concrete cues (layout, palette, contract, failure mode, motion).
 3. **Rewrite as a Pro Spec:** Output a tight, copy-paste-ready specification with these exact blocks:
-   - **Goal & Exact Terms:** Rewrite the request using precise domain vocabulary (from [vocab-map.md](./references/vocab-map.md), or [vocab-gamedev-3d.md](./references/vocab-gamedev-3d.md) when building 3D/games).
+   - **Goal & Exact Terms:** Rewrite the request using precise domain vocabulary (from [vocab-map.md](./references/vocab-map.md)).
    - **Architecture & Guardrails:** Map each change to the **current repository's** actual layers, folders, and conventions (inspect `AGENTS.md`, `README.md`, or directory layout if needed — never assume a fixed framework). Respect:
      - Separation of concerns (pure domain logic isolated from UI, I/O, and framework glue).
      - Project conventions, existing dependencies, and test/lint tooling.

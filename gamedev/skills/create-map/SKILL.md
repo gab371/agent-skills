@@ -3,7 +3,7 @@ name: create-map
 description: >-
   Creates a complete, AAA welded-KCL PeerKart circuit from a single natural-language
   creative prompt (matching Caldeira de Feu & Canopée d'Émeraude quality on the first try):
-  silently expands the prompt with slop-to-spec, sculpts custom Blender GLB landmarks/flora/hazards
+  silently expands the prompt into a concrete internal spec, sculpts custom Blender GLB landmarks/flora/hazards
   (with BOOLEAN EXACT carving and Bishop parallel-transport frames), builds pure src/core welded
   KCL geometry + Zone 0/1/2 vertex colors + enclosing world shell + 3-jump shortcut gauntlet with
   timed hazards + zero dynamic PointLights + 3-layer VFX, and verifies with Vitest, dual builds,
@@ -45,7 +45,7 @@ Références obligatoires à lire avant de coder :
 6. **Fluidité 60/120 Hz & 24 joueurs** (Lois 12 & 18) : `frustumCulled = false` sur tout `InstancedMesh` / `Points` animé ; zéro `backdrop-blur` sur le HUD ; drift caméra/carrosserie déjà lissés (`camLateral`, `visualDriftYaw`) ; drone de secours pré-alloué et `prewarm()`.
 7. **`src/core/` 100 % pur et déterministe** (zéro Three.js, React, DOM, PeerJS, `Math.random()`).
 8. **Tous les fichiers `< 500` lignes**, `drawCalls <= 150`, `oxlint` `0/0`, `build` & `build:lib` verts.
-9. **Réponse en français simple et concise** — `/slop-to-spec` reste interne.
+9. **Réponse en français simple et concise** — la spécification interne reste silencieuse.
 
 ---
 
@@ -66,7 +66,7 @@ Références obligatoires à lire avant de coder :
 
 ---
 
-## Phase 0 — Traduction interne `/slop-to-spec` (silencieuse)
+## Phase 0 — Traduction en spécification interne (silencieuse)
 
 Fixer avant de coder :
 - **Horaire & palette uniques** (jamais un doublon d'une autre carte du Blueprint).

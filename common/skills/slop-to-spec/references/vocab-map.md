@@ -2,8 +2,6 @@
 
 Quick translation reference for turning casual requests into concrete engineering specs across **any language or stack** (Web, Mobile, Backend, CLI, Data, Games).
 
-For 3D rendering, shaders, arcade physics, WebGL performance, and real-time P2P game sync, see [vocab-gamedev-3d.md](./vocab-gamedev-3d.md).
-
 ## 1. UI / UX & Visual Polish ("plus beau / moderne / propre")
 
 | Casual phrase ("slop") | Pro technical term | Concrete engineering meaning |
