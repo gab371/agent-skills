@@ -33,6 +33,41 @@ Personal agent skills (Claude Code, Cursor, and others reading `SKILL.md`), plus
 
 ## Three.js & 3D Game Pipeline (`threejs/skills`)
 
+### Visual studio: start with one brief
+
+![Seven real-time looks and a Blender import](threejs/skills/threejs-art-director/directions.jpg)
+
+Install the three folders together (each also works independently):
+
+```sh
+npx skills add gab371/agent-skills --skill threejs-art-director blender-art-factory threejs-frame-check
+```
+
+- [threejs-art-director](threejs/skills/threejs-art-director/SKILL.md): choose a look or supply a palette, scaffold a working Three.js scene or add modules only. Includes HDR, depth-based ambient occlusion, bloom, focus, material shaders, masked fur, particles and a chase camera.
+- [blender-art-factory](gamedev/skills/blender-art-factory/SKILL.md): use the same palette for procedural solid-color props, editable `.blend` collections and batched GLBs. Includes a pocket camera example and shape builders.
+- [threejs-frame-check](threejs/skills/threejs-frame-check/SKILL.md): inspect local desktop and touch-size frames, shader failures, overflow, browser timing and optional draw stats.
+
+**Try it from this checkout** with Node 22.12+, Chrome and optional Blender 5.x. Use fresh output names. No installation into your agent is required for the demo.
+
+```sh
+node threejs/skills/threejs-art-director/scripts/create.mjs shot feature
+cd shot
+npm install
+npm test
+npm run proofs
+# Optional Blender round trip:
+blender -b --factory-startup --python-exit-code 1 --python ../gamedev/skills/blender-art-factory/scripts/camera.py -- camera-pack --palette palette.json
+node model.mjs camera-pack/glb/camera.glb
+npm run proofs -- --model
+npm run dev
+```
+
+Open the printed URL or append `?model=1` for the imported prop. Compare the seven stills in `shot/proofs/`. For a custom look edit `art.json`, run `npm run palette`, then rebuild props into a fresh directory. The runtime requires no paid APIs. The toolchain uses npm for dependencies.
+
+Example prompt: “Use threejs-art-director, blender-art-factory and threejs-frame-check. Make an original miniature clock shop with a brass automaton, fabric awning and drifting pollen. Keep the protagonist sharp. Deliver editable assets, scene, matched stills and measured frame costs.” If the style is omitted the director offers a single choice; it doesn't promise a quality score or require a specific model.
+
+### Additional pipeline tools
+
 | Skill | What it does |
 |---|---|
 | `asset-pipeline-cc0-blender` | Sources zero-account CC0 assets, cleans/separates kart parts in Blender, optimizes `.glb` |

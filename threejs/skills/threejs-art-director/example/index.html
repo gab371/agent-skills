@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Airmail · Look development</title>
+  <link rel="icon" href="data:," />
+  <style>
+    body {
+      margin: 0;
+      color: #fffaef;
+      background: #1b1a2d;
+      font: 600 14px system-ui;
+    }
+    canvas {
+      display: block;
+      width: 100vw;
+      height: 100dvh;
+    }
+    nav {
+      position: fixed;
+      inset: 14px 14px auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+    label,
+    button {
+      background: #171327db;
+      border-radius: 20px;
+      padding: 9px 14px;
+      pointer-events: auto;
+    }
+    button,
+    select {
+      font: inherit;
+      color: inherit;
+      border: none;
+      cursor: pointer;
+    }
+    select {
+      background: #272335;
+      padding: 2px 5px;
+      border-radius: 8px;
+    }
+  </style>
+  <canvas></canvas>
+  <nav>
+    <label
+      >Look
+      <select aria-label="Art direction"></select></label
+    ><button>Pause</button>
+  </nav>
+  <script type="module" src="./main.js"></script>
+</html>
