@@ -40,6 +40,7 @@ Personal agent skills (Claude Code, Cursor, and others reading `SKILL.md`), plus
 | `threejs-storybook-pbr` | Bright, glare-free Switch 2 Storybook PBR lighting, SSS shaders, selective bloom, grass/flower carpets, GLSL energy pads |
 | `threejs-blender-cc0-pipeline` | Automated Poly Haven CC0 fetcher, Blender Cycles botanical card baker/tree builder, safe `gltf-transform` wrapper |
 | `threejs-visual-qa` | GLB primitive/shadow draw-call auditor, read-only renderer telemetry, Playwright visual QA checklist |
+| `comfyui-pbr-textures` | Local ComfyUI (`Qwen-Image-2.1` / CHORD / Marigold / TRELLIS) seamless PBR texture pack generator (Albedo, Normal, Roughness, AO, ORM) & foliage alpha cards calibrated for Three.js/Blender |
 
 ## PeerKart / game dev (own skills)
 
