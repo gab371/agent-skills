@@ -18,9 +18,9 @@ export const looks = {
     edge: 2.15,
     ao: 0.9,
     glow: 0.2,
-    lens: 0.011,
+    lens: 0,
     saturation: 1.09,
-    roughness: 1,
+    roughness: 1.05,
     fov: 32,
   },
   storybook: {
@@ -163,11 +163,35 @@ export const looks = {
     roughness: 1.14,
     fov: 29,
   },
+  photoreal: {
+    title: 'Ultra Realistic',
+    sky: '#8eb4d6',
+    mist: '#dce6ef',
+    ground: '#7e8a94',
+    sun: '#fff8ee',
+    rim: '#d4e8ff',
+    main: '#244b6e',
+    accent: '#c93b2b',
+    paper: '#eef3f7',
+    ink: '#1f262e',
+    leaf: '#3b5944',
+    exposure: 0.95,
+    key: 2.75,
+    fill: 0.92,
+    edge: 1.35,
+    ao: 1.05,
+    glow: 0.08,
+    lens: 0,
+    saturation: 0.96,
+    roughness: 1.08,
+    fov: 35,
+    photoreal: true,
+  },
 }
 
 export function direction(name = 'feature', overrides = {}) {
   if (!Object.hasOwn(looks, name)) throw new Error(`Choose ${Object.keys(looks).join(', ')}`)
-  const look = { cel: false, flat: false, ...looks[name] }
+  const look = { cel: false, flat: false, photoreal: false, ...looks[name] }
   for (const [key, value] of Object.entries(overrides)) {
     const sample = look[key]
     if (
