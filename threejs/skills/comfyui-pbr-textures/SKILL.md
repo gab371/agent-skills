@@ -153,3 +153,23 @@ export function loadPbrMaterial(loader, basePath, { repeat = [4, 4], matte = tru
   })
 }
 ```
+
+---
+
+## QA Visuelle, Éclairage & Règles Studio 3D (check-list pro)
+
+Règles clés issues des workflows studio 3D multi-agents (Blender + Three.js) pour éviter les rendus plats, flous ou mal éclairés :
+
+1. **Test *Squint* (niveaux de gris 160 px)** : convertis le rendu final en niveaux de gris réduit à 160 px de large. Si le sujet principal ne se détache pas immédiatement du fond en gris, **corrige l'éclairage avant la couleur**.
+2. **Règle d'éclairage 3 points** :
+   - **Key** : une seule source chaude à 45° côté + au-dessus (la seule qui projette une ombre forte).
+   - **Fill** : ~1/6 de la puissance du key, plus froide (ciel/ombre bleutée).
+   - **Rim** : petite et vive derrière le sujet pour découper sa silhouette du fond.
+   - **Ombre de contact** sous tout ce qui touche le sol.
+3. **3 options de lumière avant d'animer** : rends 1 image fixe avec 3 éclairages côte à côte (soleil rasant gauche, fenêtre douce, lampe zénithale) sur la même caméra avant de verrouiller la scène.
+4. **Turnaround 4 angles + contrôle numérique** : pour tout asset héros Blender, rends `0°, 35°, 90°, 180°` (en tournant l'objet, pas la lumière) et vérifie numériquement qu'aucune pièce ne traverse une autre ni ne s'enfonce dans le sol (`Y=0`).
+5. **Décrire la réaction à la lumière** : dans tes prompts (ComfyUI ou Three.js), précise toujours *comment la matière réagit à la lumière* (ex. « terre cuite mate sans spéculaire », « laiton brossé à reflets étirés », « verre ambré translucide ») plutôt que des adjectifs vagues (« beau », « réaliste »).
+6. **Revue indépendante orientée chiffres** : un agent reviewer inspecte les images **avant** de lire le code et rapporte au max 7 défauts triés du pire au moins grave (`plan | problème | mesure | responsable`). Ne jamais valider « ça a l'air bien » sans mesure.
+
+> **Bonus motion design** : pour des animations 3D bouclées avec son synchronisé (`timing.json`, motion blur 16 subframes, 7 agents), voir aussi la skill publique `npx skills add flxrnc/glint` (de `@woodxbt`).
+
