@@ -1,5 +1,31 @@
 // All colors are display sRGB. Intensities, falloffs and widths are linear.
+const nintendo = {
+  title: 'Nintendo Premium PBR',
+  sky: '#4a9be8',
+  mist: '#d4ecff',
+  ground: '#8fba5a',
+  sun: '#fff0d0',
+  rim: '#fff6b8',
+  main: '#2a6fb8',
+  accent: '#e85a28',
+  paper: '#fff2d8',
+  ink: '#2c2638',
+  leaf: '#5faa3a',
+  exposure: 0.91,
+  key: 2.52,
+  fill: 1.02,
+  edge: 1.88,
+  ao: 0.88,
+  glow: 0.14,
+  lens: 0,
+  saturation: 1.12,
+  roughness: 1.06,
+  fov: 38,
+  pbr: true,
+}
+
 export const looks = {
+  nintendo,
   feature: {
     title: 'Animated Feature',
     sky: '#5199e1',
@@ -41,10 +67,11 @@ export const looks = {
     edge: 1.72,
     ao: 0.73,
     glow: 0.12,
-    lens: 0.004,
+    lens: 0,
     saturation: 1.17,
     roughness: 1.22,
     fov: 39,
+    pbr: true,
   },
   miniature: {
     title: 'Miniature World',
@@ -162,16 +189,55 @@ export const looks = {
     saturation: 0.85,
     roughness: 1.14,
     fov: 29,
+    pbr: true,
+  },
+  photoreal: {
+    title: 'Ultra Realistic',
+    sky: '#8eb4d6',
+    mist: '#dce6ef',
+    ground: '#7e8a94',
+    sun: '#fff8ee',
+    rim: '#d4e8ff',
+    main: '#244b6e',
+    accent: '#c93b2b',
+    paper: '#eef3f7',
+    ink: '#1f262e',
+    leaf: '#3b5944',
+    exposure: 0.95,
+    key: 2.75,
+    fill: 0.92,
+    edge: 1.35,
+    ao: 1.05,
+    glow: 0.08,
+    lens: 0,
+    saturation: 0.96,
+    roughness: 1,
+    fov: 35,
+    photoreal: true,
+    pbr: true,
   },
 }
 
-export function direction(name = 'feature', overrides = {}) {
+const LOOK_ALIASES = {
+  animated: 'feature',
+  switch2: 'nintendo',
+  'ice-racing': 'photoreal',
+  hyperreal: 'photoreal',
+}
+
+export function lookId(name) {
+  return Object.hasOwn(LOOK_ALIASES, name) ? LOOK_ALIASES[name] : name
+}
+
+export function direction(name = 'nintendo', overrides = {}) {
+  name = lookId(name)
   if (!Object.hasOwn(looks, name)) throw new Error(`Choose ${Object.keys(looks).join(', ')}`)
-  const look = { cel: false, flat: false, ...looks[name] }
+  const look = { cel: false, flat: false, photoreal: false, pbr: false, ...looks[name] }
   for (const [key, value] of Object.entries(overrides)) {
     const sample = look[key]
     if (
       !Object.hasOwn(look, key) ||
+      key === 'pbr' || key === 'photoreal' ||
       typeof value !== typeof sample ||
       (typeof sample === 'string' && key !== 'title' && !/^#[a-f0-9]{6}$/i.test(value)) ||
       (typeof sample === 'number' &&

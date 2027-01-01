@@ -33,38 +33,26 @@ Personal agent skills (Claude Code, Cursor, and others reading `SKILL.md`), plus
 
 ## Three.js & 3D Game Pipeline (`threejs/skills`)
 
-### Visual studio: start with one brief
+### Visual studio: create an asset from one brief
 
-![Seven real-time looks and a Blender import](threejs/skills/threejs-art-director/directions.jpg)
+Use [threejs-art-director](threejs/skills/threejs-art-director/SKILL.md) for direction and [blender-art-factory](gamedev/skills/blender-art-factory/SKILL.md) for the model. Copy or symlink those two skill folders from this checkout into your agent's skills directory. **No web project is needed for an asset.** Blender 5.x is needed for the supplied Blender scripts.
 
-Install the three folders together (each also works independently):
+**1. Pick a direction.** These are different design choices, not quality levels. Textures are welcome in all three.
 
-```sh
-npx skills add gab371/agent-skills --skill threejs-art-director blender-art-factory threejs-frame-check
-```
+- **Animated Feature (`feature`)** — cinematic character appeal, rounded shapes, selective detail in fur, fabric and lacquer. [Original stylized examples](threejs/skills/threejs-art-director/directions.jpg).
+- **Detailed stylized game PBR (`nintendo`, default)** — cartoon shapes with rich, physically lit surfaces. For a modern Ocarina of Time–style adventure, emphasize atmosphere, organic edges and handmade materials. For a Mario Kart World–style racer, emphasize color separation, readable landmarks and material contrast at speed.
+- **Ultra Realistic (`photoreal`)** — [Ice Racing](https://ice-racing.effi10.com/) or GTA 6 as visual references. Start with real dimensions, assembly, material references and plausible wear. Require textured PBR; a lighting preset cannot make a flat model realistic.
 
-- [threejs-art-director](threejs/skills/threejs-art-director/SKILL.md): choose a look or supply a palette, scaffold a working Three.js scene or add modules only. Includes HDR, depth-based ambient occlusion, bloom, focus, material shaders, masked fur, particles and a chase camera.
-- [blender-art-factory](gamedev/skills/blender-art-factory/SKILL.md): use the same palette for procedural solid-color props, editable `.blend` collections and batched GLBs. Includes a pocket camera example and shape builders.
-- [threejs-frame-check](threejs/skills/threejs-frame-check/SKILL.md): inspect local desktop and touch-size frames, shader failures, overflow, browser timing and optional draw stats.
+**2. Give the agent one prompt.** Start with “Use threejs-art-director and blender-art-factory. Deliver only the original asset, editable .blend, embedded GLB and texture sources. Do not change my game.” Append one of these:
 
-**Try it from this checkout** with Node 22.12+, Chrome and optional Blender 5.x. Use fresh output names. No installation into your agent is required for the demo.
+- `feature`: “A courier's satchel for a film close-up. Soft bulging leather, oversized brass clasp, broad stitching and a folded cloth strap. Keep the silhouette readable at thumbnail size.”
+- `nintendo`, adventure: “A hillside shrine gate viewed from 6 m. Asymmetric stone blocks, chipped edges, painted timber, sparse moss in protected joints. Use textured PBR with quiet grain and a clear opening.”
+- `nintendo`, racing: “A trackside repair kiosk readable at 100 km/h. Exaggerated roofline, bold enamel panels, rubber bumpers, brushed fasteners. Keep the road-facing silhouette uncluttered. Use textured PBR.”
+- `photoreal`: “A 1.2 m rally equipment case on a frozen service apron, viewed from 1 m. Model folded sheet metal, hinges, latches and seals. Use the supplied PBR sets, mask exposed metal at impact points and distinguish frost from polished ice. Identify any missing source maps.”
 
-```sh
-node threejs/skills/threejs-art-director/scripts/create.mjs shot feature
-cd shot
-npm install
-npm test
-npm run proofs
-# Optional Blender round trip:
-blender -b --factory-startup --python-exit-code 1 --python ../gamedev/skills/blender-art-factory/scripts/camera.py -- camera-pack --palette palette.json
-node model.mjs camera-pack/glb/camera.glb
-npm run proofs -- --model
-npm run dev
-```
+**3. Specify the texture source.** For `nintendo` and `photoreal`, use matched base color, tangent normal and roughness on detailed surfaces, plus metalness masks where materials mix. Supply a folder, authorize licensed scans, or request original procedural bakes. Preserve authored UVs with native glTF; use `build_pbr` for compatible procedural materials. `build()` is a solid-color path, not a textured final.
 
-Open the printed URL or append `?model=1` for the imported prop. Compare the seven stills in `shot/proofs/`. For a custom look edit `art.json`, run `npm run palette`, then rebuild props into a fresh directory. The runtime requires no paid APIs. The toolchain uses npm for dependencies.
-
-Example prompt: “Use threejs-art-director, blender-art-factory and threejs-frame-check. Make an original miniature clock shop with a brass automaton, fabric awning and drifting pollen. Keep the protagonist sharp. Deliver editable assets, scene, matched stills and measured frame costs.” If the style is omitted the director offers a single choice; it doesn't promise a quality score or require a specific model.
+[comfyui-pbr-textures](threejs/skills/comfyui-pbr-textures/SKILL.md) is optional. A single albedo yields estimates, not measured relief or reflectance. For an existing game only, see [Three.js integration](threejs/skills/threejs-art-director/integration.md) and [frame checks](threejs/skills/threejs-frame-check/SKILL.md).
 
 ### Additional pipeline tools
 
@@ -75,6 +63,7 @@ Example prompt: “Use threejs-art-director, blender-art-factory and threejs-fra
 | `threejs-storybook-pbr` | Bright, glare-free Switch 2 Storybook PBR lighting, SSS shaders, selective bloom, grass/flower carpets, GLSL energy pads |
 | `threejs-blender-cc0-pipeline` | Automated Poly Haven CC0 fetcher, Blender Cycles botanical card baker/tree builder, safe `gltf-transform` wrapper |
 | `threejs-visual-qa` | GLB primitive/shadow draw-call auditor, read-only renderer telemetry, Playwright visual QA checklist |
+| `comfyui-pbr-textures` | Local ComfyUI image workflows, offline PBR estimates, ORM packs and foliage alpha cards |
 
 ## PeerKart / game dev (own skills)
 

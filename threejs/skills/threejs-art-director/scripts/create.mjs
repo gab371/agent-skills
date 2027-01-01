@@ -3,7 +3,7 @@ import { fileURLToPath } from 'node:url'
 import { resolve, dirname, join } from 'node:path'
 import { direction, looks } from '../studio/looks.js'
 
-const [folder, look = 'feature', mode = 'demo', ...rest] = process.argv.slice(2)
+const [folder, look = 'nintendo', mode = 'demo', ...rest] = process.argv.slice(2)
 if (!folder || !['demo', 'modules'].includes(mode) || rest.length) {
   console.error(`node create.mjs NEW_DIRECTORY [${Object.keys(looks).join('|')}] [demo|modules]`)
   process.exit(2)

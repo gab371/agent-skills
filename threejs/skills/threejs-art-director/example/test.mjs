@@ -6,7 +6,9 @@ import { chase } from './studio/motion.js'
 
 for (const key of Object.keys(looks)) assert.equal(direction(key).title, looks[key].title)
 assert.equal(direction('feature', { main: '#ac2030' }).main, '#ac2030')
-assert.equal(direction().main, '#0e898a')
+assert.equal(direction().title, 'Nintendo Premium PBR')
+assert.equal(direction('feature').title, 'Animated Feature')
+assert.equal(direction('photoreal').photoreal, true)
 for (const override of [{ main: 'unknown' }, { ao: 3 }, { fov: 0 }, { oops: true }]) {
   assert.throws(() => direction('feature', override))
 }

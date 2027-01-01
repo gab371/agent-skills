@@ -31,6 +31,27 @@ function draw(seconds, dt, position, yaw, speed01, cut) {
 
 `stage` adds a sky dome, generated environment, fog and three lights and configures shadows and ACES. It is for a fresh scene, or **replace** conflicting lights/sky. It never enables shadow flags on meshes for you. High = HDR + 4× MSAA, half-resolution ambient obscurance and bright extraction, depth-aware bokeh and grading. `medium` drops offscreen MSAA. `low` or missing float color targets bypass the whole post stack, including cel outlines. Check `rig.hdr`. No accumulation history, ray tracing or offscreen occluders. For a host with its own lighting, use `createLens(renderer,look)` from `studio/lens.js` directly instead, then `lens.render(scene,camera,focusDistance)`. Render to the screen, not another composer; **one** final tone and sRGB transform.
 
+## Textured surfaces
+
+Keep imported GLB materials, UV sets, tangent handedness and texture transforms. Do not replace them with `finish()`. For a new UV-mapped mesh, use sRGB for base color, OpenGL tangent normals and linear ORM (R occlusion, G roughness, B metalness). The following assumes regular Three.js UVs and a single common UV set:
+
+```js
+const loader = new THREE.TextureLoader()
+const [map, normalMap, orm] = await Promise.all(
+  ['albedo', 'normal', 'orm'].map(channel => loader.loadAsync(`/textures/stone_${channel}.png`))
+)
+map.colorSpace = THREE.SRGBColorSpace
+normalMap.colorSpace = orm.colorSpace = THREE.NoColorSpace
+const stone = new THREE.MeshStandardMaterial({
+  map, normalMap, aoMap: orm, roughnessMap: orm, metalnessMap: orm,
+  roughness: 1, metalness: 1,
+})
+```
+
+The factors multiply the maps. Without a metalness texture use `metalness: 0` for stone, rubber and opaque paint. For maps manually attached to glTF geometry match the existing `flipY` (normally false) and UV channel. Dispose shared ORM once. Check relief under raking light before adjusting strength.
+
+`pbrTextures` from `studio/finish.js` provides procedural tiles for previews or stylized work, e.g. `const tile = pbrTextures('snow_ice', 42)`. Assign `tile.map`, `tile.normalMap` and `tile.roughnessMap` with roughness factor 1. Set metalness separately. Call `tile.dispose()` on teardown. These are not scanned materials. The example subject and look selector do not retexture imported assets.
+
 ## Surfaces and fur
 
 ```js

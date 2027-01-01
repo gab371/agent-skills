@@ -20,7 +20,11 @@ if (fixed) document.querySelector('nav').remove()
 const scene = new T.Scene(),
   camera = new T.PerspectiveCamera(look.fov, 1, 0.08, 100)
 const renderer = new T.WebGLRenderer({ canvas: document.querySelector('canvas'), antialias: true })
-const rig = stage(renderer, scene, look, { quality: config.quality, span: 9 })
+const rig = stage(renderer, scene, look, {
+  quality: config.quality,
+  span: 9,
+  envIntensity: look.photoreal ? 0.62 : 0.28,
+})
 const dust = motes(scene, { seed: config.seed, span: 13, color: look.paper })
 const model = url.searchParams.has('model')
 async function turntable() {
